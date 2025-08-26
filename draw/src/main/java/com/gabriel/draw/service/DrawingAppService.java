@@ -17,6 +17,7 @@ public class  DrawingAppService implements AppService {
     private ShapeMode shapeMode = ShapeMode.Line;
     private DrawMode drawMode = DrawMode.Idle;
 
+
     MoverService moverService;
     ScalerService scalerService;
 

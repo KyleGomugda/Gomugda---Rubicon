@@ -17,5 +17,6 @@ public class DrawingFrame extends JFrame {
 
         DrawingView drawingView = new DrawingView(appService);
         this.getContentPane().add(drawingView);
+
     }
 }
