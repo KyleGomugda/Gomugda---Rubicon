@@ -19,4 +19,7 @@ public class DrawingFrame extends JFrame {
         this.getContentPane().add(drawingView);
 
     }
+
+
+
 }
