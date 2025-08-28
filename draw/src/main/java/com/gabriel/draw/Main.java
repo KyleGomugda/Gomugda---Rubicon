@@ -10,8 +10,6 @@ import com.gabriel.drawfx.model.Drawing;
 import com.gabriel.drawfx.service.AppService;
 
 import javax.swing.*;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -24,8 +22,6 @@ public class Main {
         drawingFrame.setVisible(true);
         drawingFrame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         drawingFrame.setSize(500,500);
-        drawingFrame.setJMenuBar(mb);
-
 
 
     }

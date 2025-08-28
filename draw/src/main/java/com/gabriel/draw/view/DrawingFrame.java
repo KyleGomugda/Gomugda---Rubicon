@@ -1,7 +1,6 @@
 package com.gabriel.draw.view;
 
 import com.gabriel.draw.controller.DrawingWindowController;
-import com.gabriel.drawfx.model.Drawing;
 import com.gabriel.drawfx.service.AppService;
 
 import javax.swing.*;
@@ -18,6 +17,8 @@ public class DrawingFrame extends JFrame {
         DrawingView drawingView = new DrawingView(appService);
         this.getContentPane().add(drawingView);
 
+        DrawingMB menuBar = new DrawingMB(appService);
+        this.setJMenuBar(menuBar);
     }
 
 
